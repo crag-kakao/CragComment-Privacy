@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CragCommentのプライバシーポリシー" />
+  <title>CragComment プライバシーポリシー</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18221d;
+      --muted: #526159;
+      --paper: #fffdf7;
+      --canvas: #edf3ec;
+      --accent: #175c43;
+      --line: #ced9d1;
+      --note: #e4efe7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, #dce9df 0, transparent 34rem),
+        var(--canvas);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    main {
+      width: min(100% - 32px, 800px);
+      margin: 48px auto;
+      padding: clamp(28px, 6vw, 64px);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 18px 48px rgb(24 34 29 / 10%);
+    }
+
+    header {
+      padding-bottom: 28px;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    h1,
+    h2 {
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+      line-height: 1.4;
+      text-wrap: balance;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 6vw, 3.25rem);
+      letter-spacing: 0.02em;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: clamp(1.25rem, 3vw, 1.55rem);
+    }
+
+    section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-of-type {
+      border-bottom: 0;
+    }
+
+    p,
+    ul {
+      margin: 0 0 14px;
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 1.4em;
+    }
+
+    a {
+      color: var(--accent);
+      font-weight: 700;
+      text-underline-offset: 0.2em;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    .summary {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .identity {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 8px 20px;
+      margin: 0;
+      padding: 18px 20px;
+      background: var(--note);
+      border-radius: 10px;
+    }
+
+    .identity dt {
+      font-weight: 700;
+    }
+
+    .identity dd {
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .dates {
+      color: var(--muted);
+    }
+
+    @media (max-width: 560px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .identity {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+
+      .identity dd + dt {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>CragComment プライバシーポリシー</h1>
+      <p class="summary">
+        本ポリシーは、CragCommentが扱う権限、端末内のデータ、外部通信、
+        バックアップについて説明します。
+      </p>
+    </header>
+
+    <section aria-labelledby="about">
+      <h2 id="about">1. このアプリについて</h2>
+      <p>
+        CragCommentは、ローカル動画の再生中や外部の動画アプリでの視聴中に、
+        ユーザーが選択したコメントを画面上へ表示するアプリです。Cragcoffeeが提供しています。
+      </p>
+      <p>
+        CragCommentは、ニコニコ（Niconico）／株式会社ドワンゴ（Dwango）および
+        各動画配信サービスとは独立して提供されるアプリであり、これらのサービスの公式アプリではありません。
+      </p>
+    </section>
+
+    <section aria-labelledby="developer">
+      <h2 id="developer">2. 開発者情報</h2>
+      <dl class="identity">
+        <dt>Developer</dt>
+        <dd>Cragcoffee</dd>
+        <dt>Privacy contact</dt>
+        <dd><a href="mailto:cragcoffee96@gmail.com">cragcoffee96@gmail.com</a></dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="overlay-permission">
+      <h2 id="overlay-permission">3. 他のアプリの上に表示する権限</h2>
+      <p>
+        コメントのオーバーレイと手動操作用のコントローラーを他のアプリの上に表示するため、
+        Androidの「他のアプリの上に表示」権限を使用します。
+        この権限はユーザーがAndroid設定で明示的に許可します。許可されていない場合、
+        CragCommentはオーバーレイを開始しません。
+      </p>
+    </section>
+
+    <section aria-labelledby="foreground-service">
+      <h2 id="foreground-service">4. フォアグラウンドサービスと通知</h2>
+      <p>
+        オーバーレイ表示中は、他のアプリを操作している間も表示を継続し、動作中であることを示すため、
+        フォアグラウンドサービスと通知を使用します。通知にはオーバーレイを停止する操作があります。
+        アプリまたは通知からオーバーレイを停止した後はサービスを終了します。
+        Android設定で表示権限を取り消した場合もサービスを停止します。
+      </p>
+    </section>
+
+    <section aria-labelledby="selected-files">
+      <h2 id="selected-files">5. ユーザーが選択したファイル</h2>
+      <p>
+        動画とコメントファイルは、Androidのファイル選択画面からユーザーが明示的に選択します。
+        CragCommentは、選択した動画本体やコメントファイル本体をCragcoffeeが管理するサーバーへアップロードしません。
+      </p>
+      <p>
+        選択したファイルを再び利用できるよう、content URI、表示名、利用可能状態、
+        およびファイル提供元が対応する場合の継続的な読み取り権限を端末内で扱うことがあります。
+      </p>
+    </section>
+
+    <section aria-labelledby="local-data">
+      <h2 id="local-data">6. 端末内に保存する情報</h2>
+      <p>CragCommentは、機能を提供するため、次の情報を端末内に保存することがあります。</p>
+      <ul>
+        <li>現在選択している動画とコメント、最近使用したファイルおよびローカル動画履歴</li>
+        <li>作品名、話数、コメント件数などの作品管理情報</li>
+        <li>動画とコメントの関連付け</li>
+        <li>外部視聴ラベル、その履歴およびお気に入り</li>
+        <li>動画に関連付けたニコニコ動画ID</li>
+        <li>NGワード</li>
+        <li>コメント表示密度とコメント速度などの設定</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="automatic-backup">
+      <h2 id="automatic-backup">7. 自動バックアップと端末間転送</h2>
+      <p>
+        Androidの自動バックアップと端末間転送では、コメント表示密度とコメント速度だけを対象にします。
+        content URI、ファイルの表示名、履歴、作品管理情報、関連付け、NGワードなどは対象外です。
+        ファイルに対するAndroidの読み取り権限もバックアップされません。
+      </p>
+    </section>
+
+    <section aria-labelledby="manual-backup">
+      <h2 id="manual-backup">8. 手動メタデータバックアップ</h2>
+      <p>
+        ユーザーは、アプリ内の操作から管理情報をJSONファイルへ書き出せます。
+        保存先はユーザー自身がAndroidのファイル選択画面で選択します。
+      </p>
+      <p>
+        JSONには、content URI、表示名、作品名・話数、コメント件数、動画とコメントの関連付け、
+        外部視聴ラベル・履歴・お気に入りなどが含まれる場合があります。
+        動画本体、コメントファイル本体、コメント本文、およびファイルの読み取り権限は含まれません。
+        クラウドストレージなどを保存先に選んだ場合は、そのサービスのデータ取扱いが適用されます。
+      </p>
+    </section>
+
+    <section aria-labelledby="snapshot-search">
+      <h2 id="snapshot-search">9. ニコニコ動画のSnapshot Search</h2>
+      <p>
+        ユーザーがアプリ内で明示的に検索操作を行った場合に限り、検索語をHTTPSで、
+        ニコニコ／株式会社ドワンゴが提供するSnapshot Search APIへ送信します。
+        この通信では、APIの利用に必要なアプリ名・バージョンなどの識別情報も送信されます。
+      </p>
+      <p>
+        CragCommentは検索語を検索履歴として永続保存しません。
+        ローカル動画、コメントファイル、content URI、動画配信サービスのログイン情報や映像は送信しません。
+        ユーザーが選んだニコニコ動画IDは、動画との関連付けとして端末内へ保存できます。
+      </p>
+      <p>
+        通信先には通常のネットワーク通信に伴うIPアドレスなどが伝わる場合があります。
+        送信後の情報は、Snapshot Search API提供者の規約およびプライバシー上の取扱いに従い、
+        Cragcoffeeがその取扱いを保証するものではありません。
+      </p>
+    </section>
+
+    <section aria-labelledby="third-party-services">
+      <h2 id="third-party-services">10. 第三者サービス</h2>
+      <p>
+        CragCommentは、ニコニコ／株式会社ドワンゴのSnapshot Search APIを第三者サービスとして利用します。
+        CragCommentはニコニコまたは株式会社ドワンゴが提供する公式アプリではなく、
+        各動画配信サービスが提供する公式アプリでもありません。
+      </p>
+    </section>
+
+    <section aria-labelledby="unused-data">
+      <h2 id="unused-data">11. 利用していない情報と機能</h2>
+      <p>現在のCragCommentには、次の情報取得または機能はありません。</p>
+      <ul>
+        <li>アプリアカウントまたはログイン機能</li>
+        <li>パスワード、認証トークン、ブラウザCookieの取得</li>
+        <li>広告SDK、利用状況分析SDK、行動追跡SDK、クラッシュテレメトリーSDK</li>
+        <li>課金、購入、サブスクリプション</li>
+        <li>通知アクセス権限による他のアプリの通知本文の取得</li>
+        <li>MediaSessionを利用した他のアプリの再生情報の取得</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">12. 保存期間と削除</h2>
+      <p>
+        端末内の管理情報に一律の保存期間は設けていません。
+        ユーザーはアプリ内の各管理画面から、履歴、ライブラリ項目、関連付け、ラベル、
+        お気に入り、NGワードなどを個別に削除または消去できます。
+      </p>
+      <p>
+        Android設定でCragCommentのアプリデータを削除するか、アプリをアンインストールすると、
+        端末内のアプリデータを削除できます。ただし、自動バックアップ対象のコメント表示密度と速度は、
+        Androidのバックアップ機能により復元される場合があります。
+        手動で書き出したJSONファイルは、ユーザーが保存先から削除してください。
+      </p>
+      <p>
+        CragCommentにはアプリアカウントがないため、アカウント削除機能はありません。
+        Snapshot Search APIへ送信した情報の保存期間と削除は、提供者の取扱いに従います。
+      </p>
+    </section>
+
+    <section aria-labelledby="security">
+      <h2 id="security">13. セキュリティ</h2>
+      <p>
+        Snapshot Search APIとの通信にはHTTPSを使用します。
+        CragCommentは、動画配信サービスやニコニコのパスワード、認証トークン、Cookieを保存しません。
+        手動バックアップにはファイル識別情報が含まれる場合があるため、保存先と共有範囲を確認してください。
+        これらの対策は、あらゆる状況で完全な安全性を保証するものではありません。
+      </p>
+    </section>
+
+    <section aria-labelledby="non-commercial">
+      <h2 id="non-commercial">14. 非営利方針</h2>
+      <p>CragCommentの初回Google Play公開版は、無料かつ非営利で提供します。</p>
+    </section>
+
+    <section aria-labelledby="policy-changes">
+      <h2 id="policy-changes">15. ポリシーの変更</h2>
+      <p>
+        機能、データの取扱い、適用される規約の変更に応じて、本ポリシーを更新することがあります。
+        将来、通知アクセス、MediaSession連携、収益化などを導入する場合は、導入前にデータ取扱いと
+        本ポリシーを再評価します。これらは現在のCragCommentが利用している機能を示すものではありません。
+      </p>
+    </section>
+
+    <section aria-labelledby="dates">
+      <h2 id="dates">16. 発効日・最終更新日</h2>
+      <p class="dates">
+        発効日: 2026年8月15日<br />
+        最終更新日: 2026年8月15日
+      </p>
+    </section>
+  </main>
+</body>
+</html>
